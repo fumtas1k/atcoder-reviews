@@ -5,7 +5,7 @@
 | コンテスト | 結果 | 順位 | パフォーマンス | レート |
 |---|---|---|---|---|
 | [AtCoder Beginner Contest 486](abc486/review.md) | 終了後の練習で 5 問 AC（A〜E。E は練習中の提出が WA で、振り返り後に模範解答で AC）。F・G は未着手。 | - | 未確定 | - |
-| [AtCoder Beginner Contest 485](abc485/review.md) | 終了後の練習で 3 問 AC（A・B・D）。C と E は振り返りの後に解き直し（サンプルと愚直解との突き合わせは通過、未提出）。F・G は未着手。 | - | 未確定 | - |
+| [AtCoder Beginner Contest 485](abc485/review.md) | 終了後の練習で 5 問 AC（A〜E。C と E は振り返りの後に解き直して AC）。F・G は未着手。 | - | 未確定 | - |
 | [AtCoder Beginner Contest 484](abc484/review.md) | 2 完（A・B） | 8501 位 | unrated | unrated |
 | [AtCoder Beginner Contest 483](abc483/review.md) | 3 完（A〜C、96.0 分、不正解 2） | 4374 位 | 813 | 1099 → 1073 |
 | [AtCoder Beginner Contest 482](abc482/review.md) | 4 完（A〜D、50.1 分） | 1620 位 | 1260 | 1079 → 1099 |
