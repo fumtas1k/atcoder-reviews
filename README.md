@@ -4,6 +4,7 @@
 
 | コンテスト | 結果 | 順位 | パフォーマンス | レート |
 |---|---|---|---|---|
+| [UNIQUE VISION Programming Contest 2026 Christmas (AtCoder Beginner Contest 489)](abc489/review.md) | 4 完（A〜D、57.6 分） | バーチャル 37 位（バーチャル参加 155 人中） | unrated | unrated |
 | [AtCoder Beginner Contest 488](abc488/review.md) | 4 完（A〜D、43.3 分） | 暫定 1782 位 | 未確定 | 1073 → 未確定 |
 | [AtCoder Beginner Contest 486](abc486/review.md) | 終了後の練習で 5 問 AC（A〜E。E は練習中の提出が WA で、振り返り後に模範解答で AC）。F・G は未着手。 | - | 未確定 | - |
 | [AtCoder Beginner Contest 485](abc485/review.md) | 終了後の練習で 5 問 AC（A〜E。C と E は振り返りの後に解き直して AC）。F・G は未着手。 | - | 未確定 | - |

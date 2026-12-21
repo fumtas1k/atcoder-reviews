@@ -1,0 +1,86 @@
+{
+  "contest": {
+    "id": "abc489",
+    "title": "UNIQUE VISION Programming Contest 2026 Christmas (AtCoder Beginner Contest 489)",
+    "url": "https://atcoder.jp/contests/abc489"
+  },
+  "tasks": [
+    {
+      "id": "abc489_a",
+      "label": "A",
+      "title": "Advent Calendar",
+      "url": "https://atcoder.jp/contests/abc489/tasks/abc489_a",
+      "directory": {
+        "path": "a",
+        "testdir": "tests",
+        "submit": "main.rb"
+      }
+    },
+    {
+      "id": "abc489_b",
+      "label": "B",
+      "title": "Matchups",
+      "url": "https://atcoder.jp/contests/abc489/tasks/abc489_b",
+      "directory": {
+        "path": "b",
+        "testdir": "tests",
+        "submit": "main.rb"
+      }
+    },
+    {
+      "id": "abc489_c",
+      "label": "C",
+      "title": "Meeting Room Reservation",
+      "url": "https://atcoder.jp/contests/abc489/tasks/abc489_c",
+      "directory": {
+        "path": "c",
+        "testdir": "tests",
+        "submit": "main.rb"
+      }
+    },
+    {
+      "id": "abc489_d",
+      "label": "D",
+      "title": "Christmas Wish Exchange",
+      "url": "https://atcoder.jp/contests/abc489/tasks/abc489_d",
+      "directory": {
+        "path": "d",
+        "testdir": "tests",
+        "submit": "main.rb"
+      }
+    },
+    {
+      "id": "abc489_e",
+      "label": "E",
+      "title": "Two Santas",
+      "url": "https://atcoder.jp/contests/abc489/tasks/abc489_e",
+      "directory": {
+        "path": "e",
+        "testdir": "tests",
+        "submit": "main.rb"
+      }
+    },
+    {
+      "id": "abc489_f",
+      "label": "F",
+      "title": "Koch Curve",
+      "url": "https://atcoder.jp/contests/abc489/tasks/abc489_f",
+      "directory": {
+        "path": "f",
+        "testdir": "tests",
+        "submit": "main.rb"
+      }
+    },
+    {
+      "id": "abc489_g",
+      "label": "G",
+      "title": "LCA Hash",
+      "url": "https://atcoder.jp/contests/abc489/tasks/abc489_g",
+      "directory": {
+        "path": "g",
+        "testdir": "tests",
+        "submit": "main.rb"
+      }
+    }
+  ]
+}
