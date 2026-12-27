@@ -6,9 +6,9 @@
 |---|---|---|---|---|
 | [AtCoder Goods Programming Contest (AtCoder Beginner Contest 490)](abc490/review.md) | 4 完（A〜D、81.0 分、不正解なし） | バーチャル 22 位（バーチャル参加 96 人中、2026-12-27 時点） | unrated | unrated |
 | [UNIQUE VISION Programming Contest 2026 Christmas (AtCoder Beginner Contest 489)](abc489/review.md) | 4 完（A〜D、57.6 分） | バーチャル 37 位（バーチャル参加 155 人中） | unrated | unrated |
-| [AtCoder Beginner Contest 488](abc488/review.md) | 4 完（A〜D、43.3 分） | 暫定 1782 位 | 未確定 | 1073 → 未確定 |
-| [AtCoder Beginner Contest 486](abc486/review.md) | 終了後の練習で 5 問 AC（A〜E。E は練習中の提出が WA で、振り返り後に模範解答で AC）。F・G は未着手。 | - | 未確定 | - |
-| [AtCoder Beginner Contest 485](abc485/review.md) | 終了後の練習で 5 問 AC（A〜E。C と E は振り返りの後に解き直して AC）。F・G は未着手。 | - | 未確定 | - |
+| [AtCoder Beginner Contest 488](abc488/review.md) | 4 完（A〜D、43.3 分） | 1769 位 | 1369 | 1082 → 1114 |
+| [AtCoder Beginner Contest 486](abc486/review.md) | 4 完（A〜D、46.4 分） | バーチャル 130 位（バーチャル参加 624 人中） | unrated | unrated |
+| [AtCoder Beginner Contest 485](abc485/review.md) | 3 完（A・B・D、98.3 分） | バーチャル 194 位（バーチャル参加 586 人中） | unrated | unrated |
 | [AtCoder Beginner Contest 484](abc484/review.md) | 2 完（A・B） | 8501 位 | unrated | unrated |
 | [AtCoder Beginner Contest 483](abc483/review.md) | 3 完（A〜C、96.0 分、不正解 2） | 4374 位 | 813 | 1099 → 1073 |
 | [AtCoder Beginner Contest 482](abc482/review.md) | 4 完（A〜D、50.1 分） | 1620 位 | 1260 | 1079 → 1099 |
