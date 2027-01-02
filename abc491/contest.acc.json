@@ -1,0 +1,86 @@
+{
+  "contest": {
+    "id": "abc491",
+    "title": "AtCoder Beginner Contest 491 (Promotion of Engineer Guild Fes)",
+    "url": "https://atcoder.jp/contests/abc491"
+  },
+  "tasks": [
+    {
+      "id": "abc491_a",
+      "label": "A",
+      "title": "Victor",
+      "url": "https://atcoder.jp/contests/abc491/tasks/abc491_a",
+      "directory": {
+        "path": "a",
+        "testdir": "tests",
+        "submit": "main.rb"
+      }
+    },
+    {
+      "id": "abc491_b",
+      "label": "B",
+      "title": "Unique Auction",
+      "url": "https://atcoder.jp/contests/abc491/tasks/abc491_b",
+      "directory": {
+        "path": "b",
+        "testdir": "tests",
+        "submit": "main.rb"
+      }
+    },
+    {
+      "id": "abc491_c",
+      "label": "C",
+      "title": "Base Anagrams",
+      "url": "https://atcoder.jp/contests/abc491/tasks/abc491_c",
+      "directory": {
+        "path": "c",
+        "testdir": "tests",
+        "submit": "main.rb"
+      }
+    },
+    {
+      "id": "abc491_d",
+      "label": "D",
+      "title": "Zabuton 2027",
+      "url": "https://atcoder.jp/contests/abc491/tasks/abc491_d",
+      "directory": {
+        "path": "d",
+        "testdir": "tests",
+        "submit": "main.rb"
+      }
+    },
+    {
+      "id": "abc491_e",
+      "label": "E",
+      "title": "Counting Sheep",
+      "url": "https://atcoder.jp/contests/abc491/tasks/abc491_e",
+      "directory": {
+        "path": "e",
+        "testdir": "tests",
+        "submit": "main.rb"
+      }
+    },
+    {
+      "id": "abc491_f",
+      "label": "F",
+      "title": "Count of Quotients of Linears",
+      "url": "https://atcoder.jp/contests/abc491/tasks/abc491_f",
+      "directory": {
+        "path": "f",
+        "testdir": "tests",
+        "submit": "main.rb"
+      }
+    },
+    {
+      "id": "abc491_g",
+      "label": "G",
+      "title": "Edge Disjoint Paths",
+      "url": "https://atcoder.jp/contests/abc491/tasks/abc491_g",
+      "directory": {
+        "path": "g",
+        "testdir": "tests",
+        "submit": "main.rb"
+      }
+    }
+  ]
+}

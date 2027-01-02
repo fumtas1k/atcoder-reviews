@@ -4,6 +4,7 @@
 
 | コンテスト | 結果 | 順位 | パフォーマンス | レート |
 |---|---|---|---|---|
+| [AtCoder Beginner Contest 491 (Promotion of Engineer Guild Fes)](abc491/review.md) | 4 完（A〜D、67.4 分、不正解 1） | 暫定 2191 位 | 未確定 | 1114 → 未確定 |
 | [AtCoder Goods Programming Contest (AtCoder Beginner Contest 490)](abc490/review.md) | 4 完（A〜D、81.0 分、不正解なし） | バーチャル 22 位（バーチャル参加 96 人中、2026-12-27 時点） | unrated | unrated |
 | [UNIQUE VISION Programming Contest 2026 Christmas (AtCoder Beginner Contest 489)](abc489/review.md) | 4 完（A〜D、57.6 分） | バーチャル 78 位（バーチャル参加 326 人中、2026-12-27 時点） | unrated | unrated |
 | [AtCoder Beginner Contest 488](abc488/review.md) | 4 完（A〜D、43.3 分） | 1769 位 | 1369 | 1082 → 1114 |
